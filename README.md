@@ -4,7 +4,7 @@ Official PyTorch implementation for **"Geometric Deep Reinforcement Learning for
 
 ---
 
-## 🌟 Overview
+## Overview
 
 Continuous robot arm control (e.g., target reaching and obstacle avoidance) possesses fundamental spatial symmetries under the Special Orthogonal group $SO(3)$. If a manipulator learns a trajectory to reach a target while detouring around an obstacle, this policy should naturally generalize when the entire workspace is rigidly rotated in 3D space.
 
@@ -16,7 +16,7 @@ We prove mathematically and demonstrate experimentally that this combination gua
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 * **Strict $SO(3)$ Equivariance:** The policy network mean satisfies $f_\theta(g \cdot s) = g \cdot f_\theta(s)$ by utilizing Vector Neurons (VN).
 * **Physics-Informed Prior Guidance:** Incorporates target attraction and obstacle repulsion vectors to guide the high-variance policy gradient.
@@ -25,7 +25,7 @@ We prove mathematically and demonstrate experimentally that this combination gua
 
 ---
 
-## 📊 Experimental Results
+## Experimental Results
 
 ### 1. Sample Efficiency under 3D Obstacles
 Our proposed **VN + APF IK Prior** model learns the task rapidly, converging to a stable success rate. In contrast, standard MLPs or models without the potential field prior fail to learn to detour around the obstacle:
@@ -39,7 +39,7 @@ When evaluated on a sweep of unseen workspace rotations ($0^\circ$ to $330^\circ
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```bash
 ├── equivariant_models_3d.py  # VN Policy, VN Value, and Standard MLP networks
@@ -81,7 +81,7 @@ python plot_results.py
 
 ---
 
-## ✉️ Citation & Contact
+## Citation & Contact
 For questions or collaborations, please contact:
 * **WonChan Cho** (Department of Mathematics, Sungkyunkwan University)
 * Email: `chln0124@skku.edu`

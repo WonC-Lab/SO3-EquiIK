@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS temporary files
+.DS_Store
+.DS_Store?
+._*
+
+# Editor / Tools configurations
+.vscode/
+
+# LaTeX source files
+*.tex
+*.pdf
+*.log
+*.aux
+*.out
